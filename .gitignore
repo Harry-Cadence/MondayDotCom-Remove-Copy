@@ -1,0 +1,9 @@
+.env
+/venv
+.venv
+__pycache__/
+archieve
+board_data.json
+invoice_board_items.json
+test.json
+
